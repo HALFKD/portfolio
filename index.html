@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HAL | ポートフォリオ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <a class="brand" href="#">HAL</a>
+    <nav class="nav">
+      <a href="#works">Works</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn--ghost" href="#" aria-label="PDFを開く">PDF</a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="kicker">Portfolio</p>
+        <h1 class="hero__title">日常に、遊び心の仕掛けを。</h1>
+
+        <p class="hero__sub">
+          実物のものづくりでは、見えない部分まで作り込み、必ず1つ仕掛けを入れます。<br />
+          BlenderやFusionなどの3Dも伸ばし中。だからこそ、アイデアを試作で検証し、改善して磨く過程まで作品として見せます。
+        </p>
+
+        <!-- Timeline slider -->
+        <div class="timeline" aria-label="作品の年代スライダー">
+          <div class="timeline__track" aria-hidden="true"></div>
+          <div class="timeline__fill" aria-hidden="true"></div>
+
+          <input
+            class="timeline__range"
+            id="timeline"
+            type="range"
+            min="0"
+            max="0"
+            step="1"
+            value="0"
+            aria-label="作品の年代を選択"
+          />
+
+          <div class="timeline__label">
+            <span class="timeline__labelTitle">現在</span>
+            <span class="timeline__labelHint">← 右へスライドで過去の作品</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section class="section" id="works">
+      <div class="section__head">
+        <h2>代表作</h2>
+        <p class="muted" id="worksCaption">現在の作品</p>
+      </div>
+
+      <div class="gridStack" id="worksStack">
+        <div class="grid" id="worksGridA">
+
+          <!-- Card slot 0 -->
+          <article class="card" data-slot="0">
+            <div class="card__media card__media--placeholder">
+              <img src="images/desk_placeholder.svg" alt="作品画像">
+            </div>
+
+            <div class="card__body">
+              <div class="meta">
+                <span class="badge">ステータス</span>
+                <div class="chips"></div>
+              </div>
+
+              <h3 class="card__title">タイトル</h3>
+
+              <p class="mode mode--look"><strong>一言</strong></p>
+              <p class="mode mode--gimmick"><strong>仕掛け：</strong>説明</p>
+
+              <ul class="bullets"></ul>
+              <p class="note"></p>
+
+              <a class="card__link" href="#">詳細を見る →</a>
+            </div>
+          </article>
+
+          <!-- Card slot 1 -->
+          <article class="card" data-slot="1">
+            <div class="card__media">
+              <img src="images/rose.jpg" alt="作品画像">
+            </div>
+
+            <div class="card__body">
+              <div class="meta">
+                <span class="badge">ステータス</span>
+                <div class="chips"></div>
+              </div>
+
+              <h3 class="card__title">タイトル</h3>
+
+              <p class="mode mode--look"><strong>一言</strong></p>
+              <p class="mode mode--gimmick"><strong>仕掛け：</strong>説明</p>
+
+              <ul class="bullets"></ul>
+              <p class="note"></p>
+
+              <a class="card__link" href="#">詳細を見る →</a>
+            </div>
+          </article>
+
+          <!-- Card slot 2 -->
+          <article class="card" data-slot="2">
+            <div class="card__media">
+              <img src="images/sphere.jpg" alt="作品画像">
+            </div>
+
+            <div class="card__body">
+              <div class="meta">
+                <span class="badge">ステータス</span>
+                <div class="chips"></div>
+              </div>
+
+              <h3 class="card__title">タイトル</h3>
+
+              <p class="mode mode--look"><strong>一言</strong></p>
+              <p class="mode mode--gimmick"><strong>仕掛け：</strong>説明</p>
+
+              <ul class="bullets"></ul>
+              <p class="note"></p>
+
+              <a class="card__link" href="#">詳細を見る →</a>
+            </div>
+          </article>
+
+        </div><!-- /#worksGridA -->
+      </div><!-- /#worksStack -->
+    </section>
+
+    <!-- IDEAS -->
+    <section class="section" id="ideas">
+      <div class="section__head">
+        <h2>Ideas（未完成）</h2>
+        <p class="muted">アイデア→試作→検証→改善の入口だけ、短く展示します。</p>
+      </div>
+
+      <div class="ideas">
+        <article class="idea">
+          <h3>アイデア名（例）</h3>
+          <p><strong>なにが面白い？</strong> 日常の前提がズレる／押すと変形する 等</p>
+          <p><strong>どう実現する？</strong> 材料・機構・形状の当たりをメモ</p>
+          <p><strong>次の最小試作</strong> まずはここだけ作る（30分〜2時間）</p>
+          <span class="badge badge--sketch">スケッチ</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head">
+        <h2>About</h2>
+      </div>
+      <div class="about">
+        <p>
+          <strong>HAL</strong> / ものづくりが好き。見えない部分まで作り込み、必ず1つ仕掛けを入れます。<br>
+          実物の工作・紙・機構の試作を軸に、BlenderやFusionで3D制作も強化中。
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="section__head">
+        <h2>Contact</h2>
+      </div>
+      <p class="muted">メール、SNS、展示・面談用リンクなど</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>© HAL</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
